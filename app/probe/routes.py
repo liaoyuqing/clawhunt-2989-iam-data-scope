@@ -14,7 +14,9 @@ from app.iam.data_scope import (
     guard_owner_assignment,
     paginate,
     resolve_site_id,
+    scoped_select,
 )
+from app.iam.errors import NotFoundError
 from app.models.probe import ProbeRecord
 from app.probe.seed import probe_context
 
@@ -133,6 +135,14 @@ def patch_record(
         record.owner_id = changes["owner_id"]
     if "title" in changes:
         record.title = changes["title"]
+
+    session.flush()
+    visible = session.scalar(
+        scoped_select(ProbeRecord, ctx).where(ProbeRecord.id == record.id)
+    )
+    if visible is None:
+        session.rollback()
+        raise NotFoundError()
     session.commit()
     session.refresh(record)
     return _serialize(record)

@@ -47,4 +47,4 @@ tests/test_startup_validation.py::test_probe_routes_are_mounted_in_test_env PASS
 tests/test_startup_validation.py::test_probe_routes_are_absent_outside_test_env PASSED [ 97%]
 tests/test_startup_validation.py::test_invalid_app_env_is_rejected PASSED [100%]
 
-============================= 45 passed in 31.59s =============================
+============================= 45 passed in 27.18s =============================
