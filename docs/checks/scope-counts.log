@@ -1,0 +1,7 @@
+dialect=postgresql
+server=PostgreSQL 16.16 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 12.3.0 20230508 (Anolis OS 12.3.0-15), 64-bit
+schema=iam_scope_2989_evidence
+seeded_records=12
+scope=self user=c5c31740-1eda-5dcf-b49f-0b4f18ae0b0c site=30bcb92f-45ae-5619-9f7c-8e6e248950b4 visible=3
+scope=site user=d89caea9-6c48-5204-b776-66c58dd62d4c site=30bcb92f-45ae-5619-9f7c-8e6e248950b4 visible=6
+scope=org user=299a1405-83d8-52b8-9f55-96fa138b8326 site=f500840c-4a1e-5d2b-ab2b-9304906b8375 visible=12

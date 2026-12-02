@@ -1,0 +1,10 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001_probe_records, 创建探针表 probe_records（仅测试库）。
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0001_probe_records -> , 创建探针表 probe_records（仅测试库）。
+tables=alembic_version,probe_records
+probe_records.columns=id,org_id,site_id,owner_id,title
+alembic_version=0001_probe_records
+tables_after_downgrade=alembic_version

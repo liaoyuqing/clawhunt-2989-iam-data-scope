@@ -1,0 +1,10 @@
+server=PostgreSQL 16.16 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 12.3.0 20230508 (Anolis OS 12.3.0-15), 64-bit
+[AC1] PASS scope=self status=200 total=3 items=3
+[AC1] PASS scope=site status=200 total=6 items=6
+[AC1] PASS scope=org status=200 total=12 items=12
+[AC2] PASS other_record_status=404 own_record_status=200
+[AC3] PASS patch_status=403 owner_after=c5c31740-1eda-5dcf-b49f-0b4f18ae0b0c
+[AC4] PASS page1_items=2 page2_items=1 total=3
+[AC5] PASS ScopeConfigurationError: 数据范围模型配置错误：ScratchMissingSite 缺少会所列 'site_id'；ScratchMissingSite 缺少归属列 'owner_id'（可用类属性 __owner_field__ 指定）
+[AC6] PASS probe_status_in_prod=404
+failures=0
